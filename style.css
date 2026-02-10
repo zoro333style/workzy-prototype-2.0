@@ -1,0 +1,131 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+  background: #f4f7fb;
+  padding: 20px;
+  color: #333;
+}
+
+/* ===== HEADER ===== */
+header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  font-size: 34px;
+  letter-spacing: 2px;
+  color: #1e3a8a;
+}
+
+header h1 span {
+  color: #facc15;
+}
+
+header p {
+  font-size: 14px;
+  color: #555;
+  margin-top: 6px;
+}
+
+/* ===== CARD (FORM) ===== */
+.card {
+  max-width: 420px;
+  margin: auto;
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.card label {
+  font-size: 14px;
+  font-weight: 600;
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 6px;
+}
+
+.card select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.card button {
+  width: 100%;
+  margin-top: 18px;
+  padding: 12px;
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.card button:hover {
+  opacity: 0.9;
+}
+
+/* ===== RESULTS ===== */
+#results {
+  max-width: 420px;
+  margin: 30px auto;
+}
+
+#results h3 {
+  margin-bottom: 12px;
+  color: #1e3a8a;
+}
+
+/* ===== WORKER CARD ===== */
+.worker {
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.worker b {
+  font-size: 16px;
+  color: #111;
+}
+
+.worker .price {
+  font-weight: bold;
+  color: #16a34a;
+  margin: 6px 0;
+}
+
+.worker button {
+  margin-top: 8px;
+  padding: 8px 14px;
+  background: #facc15;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.worker button:hover {
+  background: #fbbf24;
+}
+
+/* ===== MOBILE FRIENDLY ===== */
+@media (max-width: 480px) {
+  body {
+    padding: 12px;
+  }
+}

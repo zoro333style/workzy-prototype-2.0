@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Workzy Prototype</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>WORK<span>ZY</span></h1>
+    <p>Connecting hands to work</p>
+  </header>
+
+  <div class="card">
+    <label>Select Service</label>
+    <select id="service">
+      <option>Plumber</option>
+      <option>Carpenter</option>
+      <option>Painter</option>
+      <option>Electrician</option>
+      <option>Labourer</option>
+      <option>Truck Driver</option>
+    </select>
+
+    <label>Select Area</label>
+    <select id="area">
+      <option>Narela</option>
+      <option>Rohini</option>
+      <option>Sonipat</option>
+      <option>Kundali</option>
+      <option>Azadpur</option>
+    </select>
+
+    <button onclick="findWorkers()">Find Workers</button>
+  </div>
+
+  <div id="results"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
